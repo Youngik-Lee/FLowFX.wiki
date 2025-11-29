@@ -4,8 +4,6 @@ FLowFX is a network dynamics project that models currency movements as flows, co
 
 The core approach is to model the change in currency rates (relative to USD) as a fluid velocity vector $\mathbf{u}$, subject to momentum transfer, diffusion, and external market forces.
 
----
-
 ## 🧠 Architecture
 
 The prediction system is a hybrid model where **Machine Learning (ML)** provides the external force input to the **Navier-Stokes (NS) primary engine**.
@@ -23,8 +21,10 @@ graph TD
     D --> I(Slippage Model);
     I --> J(Final 1-Day Flow Prediction);
     J --> K(Flow Visualization);
-
+```
 The Combined External Forcing (\mathbf{f}) is a weighted average of the auxiliary models, injected into the NS simulation:
+
+\mathbf{f} = 0.5 \cdot ML_{\text{pred}} + 0.3 \cdot Reg_{\text{pred}} + 0.2 \cdot \alpha_{\text{pred}}
 
 ✨ Features
  * Data Source: Fetches live FX rates (e.g., USD/EUR, USD/JPY) from Yahoo Finance.
