@@ -1,5 +1,3 @@
-You're looking for the full, corrected README file. I apologize for the previous confusion with the unintended Ruby format.
-Here is the entire content of the optimized README file in a single, standard Markdown block:
 # FLowFX: Network-Based Currency Flow Prediction
 
 FLowFX is a network dynamics project that models currency movements as flows, constructs a currency network, applies a **Navier–Stokes-inspired network dynamics** engine to predict 1-day flow changes, and visualizes the results.
